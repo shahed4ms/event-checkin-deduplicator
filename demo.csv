@@ -1,0 +1,5 @@
+event,attendee,scanned_at
+workshop,A01,2026-12-01T09:05:00Z
+workshop,A02,2026-12-01T09:03:00Z
+workshop,A01,2026-12-01T09:00:00Z
+talk,A01,2026-12-01T11:00:00Z
